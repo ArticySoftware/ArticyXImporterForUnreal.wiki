@@ -11,11 +11,11 @@ The **ArticyImport** commandlet can be used to automate the import of **articy:d
 
 #### Commandlet Integration
 
-To integrate **ArticyImport** into your build server or automation pipeline, use the `-run` switch with the `UE4Editor-Cmd.exe` executable. This allows you to execute the **ArticyImport** commandlet with optional flags to control the import behavior.
+To integrate **ArticyImport** into your build server or automation pipeline, use the `-run` switch with the `UnrealEditor-Cmd.exe` executable. This allows you to execute the **ArticyImport** commandlet with optional flags to control the import behavior.
 
 #### Example Command:
 ```bash
-UE4Editor-Cmd.exe <PathToGame.uproject> -run=ArticyImport -ArticyReimport
+UnrealEditor-Cmd.exe <PathToGame.uproject> -run=ArticyImport -ArticyReimport
 ```
 Where:
 - `<PathToGame.uproject>` should be replaced with the path to your Unreal Engine `.uproject` file.
